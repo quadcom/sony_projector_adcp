@@ -128,6 +128,8 @@ LABEL_OVERRIDES = {
     "brt_cinema": "Bright Cinema",
     "brt_tv": "Bright TV",
     "mid": "Mid",
+    "hdr10_hlg": "HDR10 / HLG",
+    "hdr_reference_hlg": "HDR Reference / HLG",
 }
 
 # Parameters whose accepted values are a list, read with "<param> ? --range"
@@ -142,8 +144,17 @@ SELECT_PARAMS = (
     "nr",
     "hdr",
     "aspect",
+    "light_output_dyn",
+    "smooth_grd",
+    "hdr_auto",
 )
-SWITCH_PARAMS = ("real_cre", "input_lag_red", "blank")
+SWITCH_PARAMS = (
+    "real_cre",
+    "input_lag_red",
+    "blank",
+    "real_cre_dfopt",
+    "col_correction",
+)
 
 # Numeric parameters and the range used when the projector does not report one
 NUMBER_DEFAULT_RANGES = {
@@ -153,6 +164,8 @@ NUMBER_DEFAULT_RANGES = {
     "color": {"min": 0, "max": 100},
     "hue": {"min": 0, "max": 100},
     "light_output_val": {"min": 0, "max": 1000},
+    "real_cre_reso": {"min": 1, "max": 100},
+    "real_cre_noise": {"min": 1, "max": 100},
 }
 
 

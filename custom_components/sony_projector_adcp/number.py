@@ -18,6 +18,8 @@ NUMBERS = {
     "color": ("Colour", "mdi:palette-outline"),
     "hue": ("Hue", "mdi:looks"),
     "light_output_val": ("Light output", "mdi:brightness-7"),
+    "real_cre_reso": ("Reality Creation resolution", "mdi:image-size-select-large"),
+    "real_cre_noise": ("Reality Creation noise filter", "mdi:blur"),
 }
 
 

@@ -22,6 +22,9 @@ SELECTS = {
     "nr": ("Noise reduction", "mdi:blur"),
     "hdr": ("HDR", "mdi:hdr"),
     "aspect": ("Aspect", "mdi:aspect-ratio"),
+    "light_output_dyn": ("Dynamic control", "mdi:brightness-auto"),
+    "smooth_grd": ("Smooth gradation", "mdi:gradient-horizontal"),
+    "hdr_auto": ("HDR auto type", "mdi:hdr"),
 }
 
 

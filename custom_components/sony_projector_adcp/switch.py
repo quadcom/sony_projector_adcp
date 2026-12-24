@@ -15,6 +15,8 @@ SWITCHES = {
     "real_cre": ("Reality Creation", "mdi:auto-fix"),
     "input_lag_red": ("Input lag reduction", "mdi:timer-outline"),
     "blank": ("Picture blank", "mdi:projector-screen-off-outline"),
+    "real_cre_dfopt": ("Detail focus optimizer", "mdi:image-filter-center-focus-strong"),
+    "col_correction": ("Colour correction", "mdi:palette-swatch"),
 }
 
 

@@ -98,9 +98,9 @@ Every setting is also a real entity on the same device, so a dashboard can show 
 
 | Type | Entities |
 |------|----------|
-| Select | Picture mode, Input, Colour temperature, Colour space, Gamma, Motionflow, Contrast enhancer, Noise reduction, HDR, Aspect |
-| Number | Brightness, Contrast, Sharpness, Colour, Hue, Light output |
-| Switch | Reality Creation, Input lag reduction, Picture blank |
+| Select | Picture mode, Input, Colour temperature, Colour space, Gamma, Motionflow, Contrast enhancer, Noise reduction, HDR, Aspect, Dynamic control, Smooth gradation, HDR auto type |
+| Number | Brightness, Contrast, Sharpness, Colour, Hue, Light output, Reality Creation resolution, Reality Creation noise filter |
+| Switch | Reality Creation, Input lag reduction, Picture blank, Detail focus optimizer, Colour correction |
 | Button | Menu, Up, Down, Left, Right, Enter, Reset |
 
 ### Custom Services

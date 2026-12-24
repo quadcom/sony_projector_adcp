@@ -23,10 +23,26 @@ from .protocol import SonyProjectorADCP
 _LOGGER = logging.getLogger(__name__)
 
 # Numeric parameters polled with a plain integer reply
-NUMERIC_PARAMS = ("brightness", "contrast", "sharpness", "light_output_val")
+NUMERIC_PARAMS = (
+    "brightness",
+    "contrast",
+    "sharpness",
+    "light_output_val",
+    "real_cre_reso",
+    "real_cre_noise",
+)
+
+# String parameters with their own entity and no media player attribute
+EXTRA_STRING_PARAMS = (
+    "light_output_dyn",
+    "smooth_grd",
+    "hdr_auto",
+    "real_cre_dfopt",
+    "col_correction",
+)
 
 # String parameters polled besides the READ_SETTINGS ones
-STRING_PARAMS = ("input", "blank", "picture_mode", "real_cre")
+STRING_PARAMS = ("input", "blank", "picture_mode", "real_cre", *EXTRA_STRING_PARAMS)
 
 # Values cleared when the projector is not on
 CLEARED_WHEN_OFF = (
@@ -34,6 +50,7 @@ CLEARED_WHEN_OFF = (
     "picture_mode",
     "real_cre",
     *READ_SETTINGS.values(),
+    *EXTRA_STRING_PARAMS,
 )
 
 
