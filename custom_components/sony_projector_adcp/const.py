@@ -17,7 +17,7 @@ DEFAULT_USE_AUTH = True
 DEFAULT_NAME = "Sony Projector"
 
 # Update intervals
-SCAN_INTERVAL = 30  # seconds
+SCAN_INTERVAL = 5  # seconds; the projector never announces a change, so this is how late one can show
 
 # Input sources for VPL-XW5000
 INPUT_SOURCES = {
