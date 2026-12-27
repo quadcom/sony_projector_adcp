@@ -56,6 +56,9 @@ class SonyProjectorSwitch(SonyProjectorEntity, SwitchEntity):
         if not await self.coordinator.projector.set_value(self._key, state):
             raise HomeAssistantError(f"The projector did not accept {state}")
         self.coordinator.async_update_values(**{self._key: state})
+        # Reality Creation decides whether the focus optimizer can be set, so read the options again.
+        self.coordinator.mark_ranges_stale()
+        await self.coordinator.async_request_refresh()
 
     async def async_turn_on(self, **kwargs: Any) -> None:
         """Turn the setting on."""
